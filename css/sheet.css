@@ -1,0 +1,487 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    background-color: white;
+}
+
+.container>nav {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sheet {
+    width: 100%;
+    /* height: 100vh; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    /* gap: 10px; */
+}
+
+.sheet>div {
+    width: 20%;
+    height: 132px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.main-c {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    
+}
+
+
+.main-t {
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.main-c>button {
+    width: 100px;
+    height: 40px;
+    background-color: transparent;
+    border: solid 1px rgba(255, 255, 255, 0.683);
+    color: white;
+    border-radius: 3px;
+}
+
+.main-t>span {
+    color: white;
+    margin-right: 10px;
+}
+nav > a{
+    color: black;
+    text-decoration: none;
+}
+.btn{
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.Beekeeper {
+    background-color: #f6e58d;
+
+}
+
+.Spiced {
+    background-color: #ffbe76;
+}
+
+.Pink {
+    background-color: #ff7979;
+}
+
+.June {
+    background-color: #badc58;
+}
+
+.Coastal {
+    background-color: #dff9fb;
+}
+
+.Turbo {
+    background-color: #f9ca24;
+}
+
+.Quince {
+    background-color: #f0932b;
+}
+
+.Carmine {
+    background-color: #eb4d4b;
+}
+
+.Pure {
+    background-color: #6ab04c;
+}
+
+.Hint {
+    background-color: #c7ecee;
+}
+
+.Middle {
+    background-color: #7ed6df;
+}
+
+.Heliotrope {
+    background-color: #e056fd;
+}
+
+.Exodus {
+    background-color: #686de0;
+}
+
+.Deepk {
+    background-color: #30336b;
+}
+
+.Soaring {
+    background-color: #95afc0;
+}
+
+.Greenland {
+    background-color: #22a6b3;
+}
+
+.Steel {
+    background-color: #be2edd;
+}
+
+.Blurple {
+    background-color: #4834d4;
+}
+
+.Deepc {
+    background-color: #130f40;
+}
+
+.Wizard {
+    background-color: #535c68;
+}
+.Protoss{
+    background-color: #00a8ff;
+}
+.Periwinkle{
+    background-color: #9c88ff;
+}
+.Rise-N-Shine{
+    background-color: #fbc531;
+}
+.Download{
+    background-color: #4cd137;
+}
+.Seabrook{
+    background-color: #487eb0;
+}
+.Vanadyl{
+    background-color: #0097e6;
+}
+.Matt{
+    background-color: #8c7ae6;
+}
+.Nanohanacha{
+    background-color: #e1b12c;
+}
+.Skirret{
+    background-color: #44bd32;
+}
+.Naval{
+    background-color: #40739e;
+}
+.Nasturcian{
+    background-color: #e84118;
+}
+.Lynx{
+    background-color: #f5f6fa;
+}
+.Blueberry {
+    background-color: #7f8fa6;
+}
+.Mazarine{
+    background-color: #273c75;
+}
+.Blue {
+    background-color: #353b48;
+}
+.Harley{
+    background-color: #c23616;
+}
+.Hint{
+    background-color: #dcdde1;
+}
+.Chain{
+    background-color: #718093;
+}
+.Pico{
+    background-color: #192a56;
+}
+.Electromagnetic{
+    background-color: #2f3640;
+}
+.Jigglypuff{
+    background-color: #ff9ff3;
+}
+.Casandora {
+    background-color: #feca57;
+}
+.Pastel {
+    background-color: #ff6b6b;
+}
+.Megaman{
+    background-color: #48dbfb;
+}
+.Wild {
+    background-color: #1dd1a1;
+}
+.Lián {
+    background-color: #f368e0;
+}
+.Double {
+    background-color: #ff9f43;
+}
+.Amour{
+    background-color: #ee5253;
+}
+.Cyanite{
+    background-color: #0abde3;
+}
+.Dark{
+    background-color: #10ac84;
+}
+.Jade {
+    background-color: #00d2d3;
+}
+.Joust{
+    background-color: #54a0ff;
+}
+.Nasu {
+    background-color: #5f27cd;
+}
+.Light{
+    background-color: #c8d6e5;
+}
+.Fuel{
+    background-color: #576574;
+}
+.Aqua{
+    background-color: #01a3a4;
+}
+.Bleu{
+    background-color: #2e86de;
+}
+.Bluebell{
+    background-color: #341f97;
+}
+.Storm{
+    background-color: #8395a7;
+}
+.Imperial{
+    background-color: #222f3e;
+}
+.Golden {
+    background-color: #eccc68;
+}
+.Coral{
+    background-color: #ff7f50;
+}
+.Wildw{
+    background-color: #ff6b81;
+}
+.Peace{
+    background-color: #a4b0be;
+}
+.Grisaille{
+    background-color: #57606f;
+}
+.Orange{
+    background-color: #ffa502;
+}
+.Bruschetta{
+    background-color: #ff6348;
+}
+.Watermelon{
+    background-color: #ff4757;
+}
+.Bay{
+    background-color: #747d8c;
+}
+.Prestige{
+    background-color: #2f3542;
+}
+.Lime {
+    background-color: #7bed9f;
+}
+.French{
+    background-color: #70a1ff;
+}
+.Saturated {
+    background-color: #5352ed;
+}
+.White{
+    background-color: #ffffff;
+}
+.City {
+    background-color: #dfe4ea;
+}
+.UFO {
+    background-color: #2ed573;
+}
+.Clear{
+    background-color: #1e90ff;
+}
+.Bright{
+    background-color: #3742fa;
+}
+.Anti-Flash{
+    background-color: #f1f2f6;
+}
+.Twinkle{
+    background-color: #ced6e0;
+}
+.Sunflower{
+    background-color: #FFC312;
+}
+.Energos{
+    background-color: #C4E538;
+}
+.Bluem{
+    background-color: #12CBC4;
+}
+.Lavender{
+    background-color: #FDA7DF;
+}
+.Bara{
+    background-color: #ED4C67;
+}
+.Radiant{
+    border-color: #F79F1F;
+}
+.Android{
+    background-color: #A3CB38;
+}
+.Mediterranean{
+    background-color: #1289A7;
+}
+.Lavender{
+    border-color: #D980FA;
+}
+.Very{
+    background-color: #B53471;
+}
+.Puffins{
+    background-color: #EE5A24;
+}
+.Pixelated{
+    background-color: #009432;
+}
+.Merchant{
+    background-color: #0652DD;
+}
+.Forgotten{
+    background-color: #9980FA;
+}
+.Hollyhock{
+    background-color: #833471;
+}
+.Pigment{
+    background-color: #EA2027;
+}
+.Turkish{
+    background-color: #006266;
+}
+.Leagues{
+    background-color: #1B1464;
+}
+.Circumorbital{
+    background-color: #5758BB;
+}
+.Magenta{
+    background-color: #6F1E51;
+}
+.Flat{
+    background-color: #fad390;
+}
+.Melon{
+    background-color: #f8c291;
+}
+.Livid{
+    background-color: #6a89cc;
+}
+.Spray{
+    background-color: #82ccdd;
+}
+.Paradise{
+    background-color: #b8e994;
+}
+.Squash{
+    background-color: #f6b93b;
+}
+.Mandarin{
+    background-color: #e55039;
+}
+.Azraq{
+    background-color: #4a69bd;
+}
+.Dupain{
+    background-color: #60a3bc;
+}
+.Aurora{
+    background-color: #78e08f;
+}
+.Iceland{
+    background-color: #fa983a;
+}
+.Tomato{
+    background-color: #eb2f06;
+}
+.Yuè{
+    background-color: #1e3799;
+}
+.Good{
+    background-color: #3c6382;
+}
+.Waterfall{
+    background-color: #38ada9;
+}
+.Carrot{
+    background-color: #e58e26;
+}
+.Jalapeno{
+    background-color: #b71540;
+}
+.Dark{
+    background-color: #0c2461;
+}
+.Forest{
+    background-color: #0a3d62;
+}
+.Reef{
+    background-color: #079992;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:979px){
+    .main-c{
+        display: none;
+
+    }
+    .main-t{
+        display: none;
+    }
+}
